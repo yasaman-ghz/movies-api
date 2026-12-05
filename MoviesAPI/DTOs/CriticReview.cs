@@ -14,6 +14,7 @@ namespace MoviesAPI.DTOs
         public string Title { get; set; } = string.Empty;
         public string Description { get; set; } = string.Empty;
         public int Rating { get; set; }
+        [JsonIgnore]
         public Boolean IsPublished { get; set; }
         public User User { get; set; } = null!;
         //public string CreatedBy { get; set; } = string.Empty;
